@@ -3,101 +3,102 @@ CREATE DATABASE if not exists agenciavuelos;
 USE agenciavuelos;
 --
 CREATE TABLE IF NOT EXISTS ciudades (
-idciudad int auto_increment primary key,
-nombre varchar(50) not null,
-pais varchar(50) not null,
-poblacion int,
-codigoaeropuerto char(3) not null UNIQUE,
-zonahoraria varchar(10));
+        idciudad int auto_increment primary key,
+        nombre varchar(50) not null,
+        pais varchar(50) not null,
+        poblacion int,
+        codigoaeropuerto char(3) not null UNIQUE,
+        zonahoraria varchar(10));
 --
 CREATE TABLE IF NOT EXISTS aerolineas (
-idaerolinea int auto_increment primary key,
-nombre varchar(50) not null,
-codigoiata char(2) not null UNIQUE,
-pais varchar(50) not null,
-fechafundacion date,
-valoracion decimal(3,1));
+        idaerolinea int auto_increment primary key,
+        nombre varchar(50) not null,
+        codigoiata char(2) not null UNIQUE,
+        pais varchar(50) not null,
+        fechafundacion date,
+        valoracion decimal(3,1));
 --
 CREATE TABLE IF NOT EXISTS vuelos (
-idvuelo int auto_increment primary key,
-codigovuelo varchar(10) not null UNIQUE,
-idaerolinea int not null,
-idorigen int not null,
-iddestino int not null,
-fechasalida date not null,
-duracionminutos int not null,
-precio decimal(8,2) not null,
-plazasdisponibles int not null);
+        idvuelo int auto_increment primary key,
+        codigovuelo varchar(10) not null UNIQUE,
+        idaerolinea int not null,
+        idorigen int not null,
+        iddestino int not null,
+        fechasalida date not null,
+        duracionminutos int not null,
+        precio decimal(8,2) not null,
+        plazasdisponibles int not null);
 --
 CREATE TABLE IF NOT EXISTS pasajeros (
-idpasajero int auto_increment primary key,
-nombre varchar(50) not null,
-apellidos varchar(100) not null,
-email varchar(100) not null UNIQUE,
-telefono varchar(15),
-fechanacimiento date not null,
-nacionalidad varchar(50));
+       idpasajero int auto_increment primary key,
+       nombre varchar(50) not null,
+       apellidos varchar(100) not null,
+       email varchar(100) not null UNIQUE,
+       telefono varchar(15),
+       fechanacimiento date not null,
+       nacionalidad varchar(50));
 --
 CREATE TABLE IF NOT EXISTS reservas (
-idreserva int auto_increment primary key,
-idpasajero int not null,
-idvuelo int not null,
-fechareserva date not null,
-asientos int not null default 1,
-clase varchar(20) not null,
-preciototal decimal(10,2) not null,
-metodopago varchar(30) not null);
+       idreserva int auto_increment primary key,
+       idpasajero int not null,
+       idvuelo int not null,
+       fechareserva date not null,
+       asientos int not null default 1,
+       cabina varchar(20) not null,
+       tarifa varchar(20) not null,
+       preciototal decimal(10,2) not null,
+       metodopago varchar(30) not null);
 --
 alter table vuelos
-add foreign key (idaerolinea) references aerolineas(idaerolinea) on delete cascade,
-add foreign key (idorigen) references ciudades(idciudad) on delete cascade,
-add foreign key (iddestino) references ciudades(idciudad) on delete cascade;
+    add foreign key (idaerolinea) references aerolineas(idaerolinea) on delete cascade,
+    add foreign key (idorigen) references ciudades(idciudad) on delete cascade,
+    add foreign key (iddestino) references ciudades(idciudad) on delete cascade;
 --
 alter table reservas
-add foreign key (idpasajero) references pasajeros(idpasajero) on delete cascade,
-add foreign key (idvuelo) references vuelos(idvuelo) on delete cascade;
+    add foreign key (idpasajero) references pasajeros(idpasajero) on delete cascade,
+    add foreign key (idvuelo) references vuelos(idvuelo) on delete cascade;
 --
 delimiter ||
 create function existeCodigoAeropuerto(f_codigo char(3))
-returns bit
-reads sql data
+    returns bit
+    reads sql data
 begin
-	declare i int;
-	select count(*) into i from ciudades where codigoaeropuerto = f_codigo;
-	return i > 0;
+    declare i int;
+    select count(*) into i from ciudades where codigoaeropuerto = f_codigo;
+    return i > 0;
 end; ||
 delimiter ;
 --
 delimiter ||
 create function existeCodigoIata(f_codigo char(2))
-returns bit
-reads sql data
+    returns bit
+    reads sql data
 begin
-	declare i int;
-	select count(*) into i from aerolineas where codigoiata = f_codigo;
-	return i > 0;
+    declare i int;
+    select count(*) into i from aerolineas where codigoiata = f_codigo;
+    return i > 0;
 end; ||
 delimiter ;
 --
 delimiter ||
 create function existeCodigoVuelo(f_codigo varchar(10))
-returns bit
-reads sql data
+    returns bit
+    reads sql data
 begin
-	declare i int;
-	select count(*) into i from vuelos where codigovuelo = f_codigo;
-	return i > 0;
+    declare i int;
+    select count(*) into i from vuelos where codigovuelo = f_codigo;
+    return i > 0;
 end; ||
 delimiter ;
 --
 delimiter ||
 create function existeEmailPasajero(f_email varchar(100))
-returns bit
-reads sql data
+    returns bit
+    reads sql data
 begin
-	declare i int;
-	select count(*) into i from pasajeros where email = f_email;
-	return i > 0;
+    declare i int;
+    select count(*) into i from pasajeros where email = f_email;
+    return i > 0;
 end; ||
 delimiter ;
 --
@@ -125,7 +126,7 @@ INSERT INTO pasajeros (nombre, apellidos, email, telefono, fechanacimiento, naci
 ('Marc', 'Dubois', 'marc@mail.fr', '612345678', '1990-09-30', 'Francesa'),
 ('Javier', 'Lopez Martin', 'javi@mail.com', '655987321', '2003-01-05', 'Espanola');
 --
-INSERT INTO reservas (idpasajero, idvuelo, fechareserva, asientos, clase, preciototal, metodopago) VALUES
-(1, 1, '2026-12-01', 2, 'Turista', 119.98, 'Tarjeta'),
-(2, 4, '2026-12-05', 1, 'Business', 271.50, 'PayPal'),
-(3, 3, '2026-12-10', 1, 'Turista', 189.50, 'Transferencia');
+INSERT INTO reservas (idpasajero, idvuelo, fechareserva, asientos, cabina, tarifa, preciototal, metodopago) VALUES
+(1, 1, '2026-12-01', 2, 'Turista', 'Básica', 119.98, 'Tarjeta'),
+(2, 4, '2026-12-05', 1, 'Business', 'Flexible', 271.50, 'PayPal'),
+(3, 3, '2026-12-10', 1, 'Turista', 'Óptima', 189.50, 'Transferencia');
