@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="gui.Vista">
+  <grid id="44c" binding="panel1" layout-manager="FormLayout">
+    <rowspec value="fill:d:grow"/>
+    <colspec value="fill:d:grow"/>
+    <constraints>
+      <xy x="20" y="20" width="980" height="650"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <tabbedpane id="44d" binding="tabbedPane1">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+          <forms/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <grid id="3e9" binding="JPanelCiudad" layout-manager="FormLayout">
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="fill:120dlu:grow"/>
+            <colspec value="fill:d:noGrow"/>
+            <colspec value="left:6dlu:noGrow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <tabbedpane title="Ciudades"/>
+            </constraints>
+            <properties/>
+            <border type="empty">
+              <size top="12" left="12" bottom="12" right="12"/>
+            </border>
+            <children>
+              <component id="3ea" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Nombre"/>
+                </properties>
+              </component>
+              <component id="3eb" class="javax.swing.JTextField" binding="txtNombreCiudad">
+                <constraints>
+                  <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="3ec" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="País"/>
+                </properties>
+              </component>
+              <component id="3ed" class="javax.swing.JTextField" binding="txtPaisCiudad">
+                <constraints>
+                  <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="3ee" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Población"/>
+                </properties>
+              </component>
+              <component id="3ef" class="javax.swing.JTextField" binding="txtPoblacion">
+                <constraints>
+                  <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="3f0" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Código de aeropuerto"/>
+                </properties>
+              </component>
+              <component id="3f1" class="javax.swing.JTextField" binding="txtCodigoAeropuerto">
+                <constraints>
+                  <grid row="6" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="3f2" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Zona horaria"/>
+                </properties>
+              </component>
+              <component id="3f3" class="javax.swing.JComboBox" binding="comboZonaHoraria">
+                <constraints>
+                  <grid row="8" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <grid id="3f4" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="2">
+                <constraints>
+                  <grid row="10" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="3f5" class="javax.swing.JButton" binding="btnCiudadesAnadir">
+                    <constraints/>
+                    <properties>
+                      <text value="Añadir"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="3f6" class="javax.swing.JButton" binding="btnCiudadesModificar">
+                    <constraints/>
+                    <properties>
+                      <text value="Modificar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="3f7" class="javax.swing.JButton" binding="btnCiudadesEliminar">
+                    <constraints/>
+                    <properties>
+                      <text value="Eliminar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <scrollpane id="3f8">
+                <constraints>
+                  <grid row="12" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="3f9" class="javax.swing.JTable" binding="ciudadesTabla">
+                    <constraints/>
+                    <properties/>
+                  </component>
+                </children>
+              </scrollpane>
+            </children>
+          </grid>
+          <grid id="3fa" binding="JPanelAerolinea" layout-manager="FormLayout">
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="fill:120dlu:grow"/>
+            <colspec value="fill:d:noGrow"/>
+            <colspec value="left:6dlu:noGrow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <tabbedpane title="Aerolíneas"/>
+            </constraints>
+            <properties/>
+            <border type="empty">
+              <size top="12" left="12" bottom="12" right="12"/>
+            </border>
+            <children>
+              <component id="3fb" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Nombre"/>
+                </properties>
+              </component>
+              <component id="3fc" class="javax.swing.JTextField" binding="txtNombreAerolinea">
+                <constraints>
+                  <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="3fd" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Código de aerolínea"/>
+                </properties>
+              </component>
+              <component id="3fe" class="javax.swing.JTextField" binding="txtCodigoIATA">
+                <constraints>
+                  <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="3ff" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="País"/>
+                </properties>
+              </component>
+              <component id="400" class="javax.swing.JTextField" binding="txtPaisAerolinea">
+                <constraints>
+                  <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="401" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Fundación"/>
+                </properties>
+              </component>
+              <component id="402" class="com.github.lgooddatepicker.components.DatePicker" binding="fechaFundacion">
+                <constraints>
+                  <grid row="6" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="403" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Valoración"/>
+                </properties>
+              </component>
+              <component id="404" class="javax.swing.JTextField" binding="txtValoracion">
+                <constraints>
+                  <grid row="8" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <grid id="405" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="2">
+                <constraints>
+                  <grid row="10" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="406" class="javax.swing.JButton" binding="btnAerolineasAnadir">
+                    <constraints/>
+                    <properties>
+                      <text value="Añadir"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="407" class="javax.swing.JButton" binding="btnAerolineasModificar">
+                    <constraints/>
+                    <properties>
+                      <text value="Modificar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="408" class="javax.swing.JButton" binding="btnAerolineasEliminar">
+                    <constraints/>
+                    <properties>
+                      <text value="Eliminar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <scrollpane id="409">
+                <constraints>
+                  <grid row="12" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="40a" class="javax.swing.JTable" binding="aerolineasTabla">
+                    <constraints/>
+                    <properties/>
+                  </component>
+                </children>
+              </scrollpane>
+            </children>
+          </grid>
+          <grid id="40b" binding="JPanelVuelo" layout-manager="FormLayout">
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="fill:120dlu:grow"/>
+            <colspec value="fill:d:noGrow"/>
+            <colspec value="left:6dlu:noGrow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <tabbedpane title="Vuelos"/>
+            </constraints>
+            <properties/>
+            <border type="empty">
+              <size top="12" left="12" bottom="12" right="12"/>
+            </border>
+            <children>
+              <component id="40c" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Código de vuelo"/>
+                </properties>
+              </component>
+              <component id="40d" class="javax.swing.JTextField" binding="txtCodigoVuelo">
+                <constraints>
+                  <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="40e" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Aerolínea"/>
+                </properties>
+              </component>
+              <component id="40f" class="javax.swing.JComboBox" binding="comboAerolinea">
+                <constraints>
+                  <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="410" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Origen"/>
+                </properties>
+              </component>
+              <component id="411" class="javax.swing.JComboBox" binding="comboOrigen">
+                <constraints>
+                  <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="412" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Destino"/>
+                </properties>
+              </component>
+              <component id="413" class="javax.swing.JComboBox" binding="comboDestino">
+                <constraints>
+                  <grid row="6" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="414" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Salida"/>
+                </properties>
+              </component>
+              <component id="415" class="com.github.lgooddatepicker.components.DatePicker" binding="fechaSalida">
+                <constraints>
+                  <grid row="8" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="416" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Duración (min)"/>
+                </properties>
+              </component>
+              <component id="417" class="javax.swing.JTextField" binding="txtDuracion">
+                <constraints>
+                  <grid row="10" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="418" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Precio (€)"/>
+                </properties>
+              </component>
+              <component id="419" class="javax.swing.JTextField" binding="txtPrecio">
+                <constraints>
+                  <grid row="12" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="41a" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Plazas disponibles"/>
+                </properties>
+              </component>
+              <component id="41b" class="javax.swing.JTextField" binding="txtPlazas">
+                <constraints>
+                  <grid row="14" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <grid id="41c" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="2">
+                <constraints>
+                  <grid row="16" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="41d" class="javax.swing.JButton" binding="btnVuelosAnadir">
+                    <constraints/>
+                    <properties>
+                      <text value="Añadir"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="41e" class="javax.swing.JButton" binding="btnVuelosModificar">
+                    <constraints/>
+                    <properties>
+                      <text value="Modificar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="41f" class="javax.swing.JButton" binding="btnVuelosEliminar">
+                    <constraints/>
+                    <properties>
+                      <text value="Eliminar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <scrollpane id="420">
+                <constraints>
+                  <grid row="18" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="421" class="javax.swing.JTable" binding="vuelosTabla">
+                    <constraints/>
+                    <properties/>
+                  </component>
+                </children>
+              </scrollpane>
+            </children>
+          </grid>
+          <grid id="422" binding="JPanelPasajero" layout-manager="FormLayout">
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="fill:120dlu:grow"/>
+            <colspec value="fill:d:noGrow"/>
+            <colspec value="left:6dlu:noGrow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <tabbedpane title="Pasajeros"/>
+            </constraints>
+            <properties/>
+            <border type="empty">
+              <size top="12" left="12" bottom="12" right="12"/>
+            </border>
+            <children>
+              <component id="423" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Nombre"/>
+                </properties>
+              </component>
+              <component id="424" class="javax.swing.JTextField" binding="txtNombrePasajero">
+                <constraints>
+                  <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="425" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Apellidos"/>
+                </properties>
+              </component>
+              <component id="426" class="javax.swing.JTextField" binding="txtApellidos">
+                <constraints>
+                  <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="427" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Correo electrónico"/>
+                </properties>
+              </component>
+              <component id="428" class="javax.swing.JTextField" binding="txtEmail">
+                <constraints>
+                  <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="429" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Teléfono"/>
+                </properties>
+              </component>
+              <component id="42a" class="javax.swing.JTextField" binding="txtTelefono">
+                <constraints>
+                  <grid row="6" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="42b" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Nacimiento"/>
+                </properties>
+              </component>
+              <component id="42c" class="com.github.lgooddatepicker.components.DatePicker" binding="fechaNacimiento">
+                <constraints>
+                  <grid row="8" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="42d" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Nacionalidad"/>
+                </properties>
+              </component>
+              <component id="42e" class="javax.swing.JTextField" binding="txtNacionalidad">
+                <constraints>
+                  <grid row="10" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <grid id="42f" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="2">
+                <constraints>
+                  <grid row="12" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="430" class="javax.swing.JButton" binding="btnPasajerosAnadir">
+                    <constraints/>
+                    <properties>
+                      <text value="Añadir"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="431" class="javax.swing.JButton" binding="btnPasajerosModificar">
+                    <constraints/>
+                    <properties>
+                      <text value="Modificar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="432" class="javax.swing.JButton" binding="btnPasajerosEliminar">
+                    <constraints/>
+                    <properties>
+                      <text value="Eliminar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <scrollpane id="433">
+                <constraints>
+                  <grid row="14" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="434" class="javax.swing.JTable" binding="pasajerosTabla">
+                    <constraints/>
+                    <properties/>
+                  </component>
+                </children>
+              </scrollpane>
+            </children>
+          </grid>
+          <grid id="435" binding="JPanelReserva" layout-manager="FormLayout">
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:d:noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="fill:120dlu:grow"/>
+            <colspec value="fill:d:noGrow"/>
+            <colspec value="left:6dlu:noGrow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <tabbedpane title="Reservas"/>
+            </constraints>
+            <properties/>
+            <border type="empty">
+              <size top="12" left="12" bottom="12" right="12"/>
+            </border>
+            <children>
+              <component id="436" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Pasajero"/>
+                </properties>
+              </component>
+              <component id="437" class="javax.swing.JComboBox" binding="comboPasajero">
+                <constraints>
+                  <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="438" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Vuelo"/>
+                </properties>
+              </component>
+              <component id="439" class="javax.swing.JComboBox" binding="comboVuelo">
+                <constraints>
+                  <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="43a" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Fecha de reserva"/>
+                </properties>
+              </component>
+              <component id="43b" class="com.github.lgooddatepicker.components.DatePicker" binding="fechaReserva">
+                <constraints>
+                  <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="43c" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Asientos"/>
+                </properties>
+              </component>
+              <component id="43d" class="javax.swing.JTextField" binding="txtAsientos">
+                <constraints>
+                  <grid row="6" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="43e" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Cabina"/>
+                </properties>
+              </component>
+              <component id="43f" class="javax.swing.JComboBox" binding="comboCabina">
+                <constraints>
+                  <grid row="8" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="440" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Tarifa"/>
+                </properties>
+              </component>
+              <component id="441" class="javax.swing.JComboBox" binding="comboTarifa">
+                <constraints>
+                  <grid row="10" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="442" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Precio total (€)"/>
+                </properties>
+              </component>
+              <component id="443" class="javax.swing.JTextField" binding="txtPrecioTotal">
+                <constraints>
+                  <grid row="12" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <component id="444" class="javax.swing.JLabel" >
+                <constraints>
+                  <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                  <text value="Método de pago"/>
+                </properties>
+              </component>
+              <component id="445" class="javax.swing.JComboBox" binding="comboMetodoPago">
+                <constraints>
+                  <grid row="14" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties>
+                </properties>
+              </component>
+              <grid id="446" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="2">
+                <constraints>
+                  <grid row="16" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="447" class="javax.swing.JButton" binding="btnReservasAnadir">
+                    <constraints/>
+                    <properties>
+                      <text value="Añadir"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="448" class="javax.swing.JButton" binding="btnReservasModificar">
+                    <constraints/>
+                    <properties>
+                      <text value="Modificar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                  <component id="449" class="javax.swing.JButton" binding="btnReservasEliminar">
+                    <constraints/>
+                    <properties>
+                      <text value="Eliminar"/>
+                      <enabled value="false"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <scrollpane id="44a">
+                <constraints>
+                  <grid row="18" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="3" anchor="8" fill="3" indent="0" use-parent-layout="false"/>
+                  <forms/>
+                </constraints>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="44b" class="javax.swing.JTable" binding="reservasTabla">
+                    <constraints/>
+                    <properties/>
+                  </component>
+                </children>
+              </scrollpane>
+            </children>
+          </grid>
+        </children>
+      </tabbedpane>
+    </children>
+  </grid>
+</form>
