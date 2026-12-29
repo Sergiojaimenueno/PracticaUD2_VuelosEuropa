@@ -1,6 +1,10 @@
 package gui;
 
+import util.Util;
+
 import javax.swing.*;
+import java.io.IOException;
+import java.sql.SQLException;
 import javax.swing.event.ListSelectionEvent;
 import javax.swing.event.ListSelectionListener;
 import javax.swing.table.TableModel;
@@ -18,7 +22,17 @@ public class Controlador extends WindowAdapter implements ListSelectionListener 
         this.vista = vista;
         vista.setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
         vista.addWindowListener(this);
-        iniciar();
+        try {
+            modelo.conectar();
+            iniciar();
+        } catch (SQLException e) {
+            Util.showErrorAlert("No se pudo iniciar agenciavuelos. Comprueba MySQL en XAMPP.\n"
+                    + e.getMessage());
+            vista.dispose();
+        } catch (IOException e) {
+            Util.showErrorAlert("No se pudo leer basedatos_java.sql en la carpeta del proyecto.");
+            vista.dispose();
+        }
     }
 
     private void iniciar() {
@@ -111,6 +125,11 @@ public class Controlador extends WindowAdapter implements ListSelectionListener 
         int respuesta = JOptionPane.showConfirmDialog(vista,
                 "¿Quieres salir de Vuelos Europa?", "Salir", JOptionPane.YES_NO_OPTION);
         if (respuesta == JOptionPane.YES_OPTION) {
+            try {
+                modelo.desconectar();
+            } catch (SQLException ex) {
+                Util.showErrorAlert("Error al cerrar la conexión: " + ex.getMessage());
+            }
             vista.dispose();
         }
     }

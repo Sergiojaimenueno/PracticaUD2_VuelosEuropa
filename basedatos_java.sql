@@ -27,7 +27,10 @@ CREATE TABLE IF NOT EXISTS vuelos (
                                       fechasalida date not null,
                                       duracionminutos int not null,
                                       precio decimal(8,2) not null,
-                                      plazasdisponibles int not null);
+                                      plazasdisponibles int not null,
+                                      foreign key (idaerolinea) references aerolineas(idaerolinea) on delete cascade,
+                                      foreign key (idorigen) references ciudades(idciudad) on delete cascade,
+                                      foreign key (iddestino) references ciudades(idciudad) on delete cascade);
 --
 CREATE TABLE IF NOT EXISTS pasajeros (
                                          idpasajero int auto_increment primary key,
@@ -47,16 +50,9 @@ CREATE TABLE IF NOT EXISTS reservas (
                                         cabina varchar(20) not null,
                                         tarifa varchar(20) not null,
                                         preciototal decimal(10,2) not null,
-                                        metodopago varchar(30) not null);
---
-alter table vuelos
-    add foreign key (idaerolinea) references aerolineas(idaerolinea) on delete cascade,
-    add foreign key (idorigen) references ciudades(idciudad) on delete cascade,
-    add foreign key (iddestino) references ciudades(idciudad) on delete cascade;
---
-alter table reservas
-    add foreign key (idpasajero) references pasajeros(idpasajero) on delete cascade,
-    add foreign key (idvuelo) references vuelos(idvuelo) on delete cascade;
+                                        metodopago varchar(30) not null,
+                                        foreign key (idpasajero) references pasajeros(idpasajero) on delete cascade,
+                                        foreign key (idvuelo) references vuelos(idvuelo) on delete cascade);
 --
 create function existeCodigoAeropuerto(f_codigo char(3))
     returns bit
