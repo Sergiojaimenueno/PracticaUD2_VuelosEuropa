@@ -1,15 +1,15 @@
 package gui;
 
 import java.io.FileInputStream;
+import java.io.FileOutputStream;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.sql.Connection;
 import java.sql.DriverManager;
-import java.sql.ResultSet;
+import java.sql.PreparedStatement;
 import java.sql.SQLException;
-import java.sql.Statement;
 import java.util.Properties;
 
 public class Modelo {
@@ -52,48 +52,47 @@ public class Modelo {
         return adminPassword;
     }
 
+    void setPropValues(String ip, String user, String pass, String adminPass) throws IOException {
+        // Guardamos en config.properties lo que el usuario ha escrito en el cuadro de Opciones
+        Properties prop = new Properties();
+        prop.setProperty("ip", ip);
+        prop.setProperty("puerto", puerto);   // Elena no tiene puerto: lo conservamos para no perderlo
+        prop.setProperty("user", user);
+        prop.setProperty("pass", pass);
+        prop.setProperty("admin", adminPass);
+        try (FileOutputStream out = new FileOutputStream("config.properties")) {
+            prop.store(out, null);
+        }
+        this.ip = ip;
+        this.user = user;
+        this.password = pass;
+        this.adminPassword = adminPass;
+    }
+
     void conectar() throws SQLException, IOException {
-        if (conexion != null && !conexion.isClosed()) {
-            return;
-        }
-
-        // Primero conectamos al servidor, porque la base puede no existir todavía.
-        String url = "jdbc:mysql://" + ip + ":" + puerto
-                + "/?useUnicode=true&characterEncoding=UTF-8&connectTimeout=5000";
-        conexion = DriverManager.getConnection(url, user, password);
         try {
-            int tablas = contarTablas();
-            if (tablas < 5) {
-                crearBaseDatos(tablas == 0);
-            }
-            conexion.setCatalog("agenciavuelos");
-        } catch (SQLException | IOException e) {
-            desconectar();
-            throw e;
+            // Si la base agenciavuelos ya existe, conectamos directamente a ella
+            conexion = DriverManager.getConnection(
+                    "jdbc:mysql://" + ip + ":" + puerto + "/agenciavuelos", user, password);
+        } catch (SQLException e) {
+            // Si no existe, conectamos al servidor SIN base de datos
+            // (Elena vuelve a poner /mibase aqui y por eso su base nunca se crea)
+            conexion = DriverManager.getConnection(
+                    "jdbc:mysql://" + ip + ":" + puerto + "/", user, password);
+            // y ejecutamos el script, que hace CREATE DATABASE y USE agenciavuelos
+            crearBaseDatos();
         }
     }
 
-    private int contarTablas() throws SQLException {
-        String sql = "SELECT COUNT(*) FROM information_schema.tables "
-                + "WHERE table_schema = 'agenciavuelos' AND table_name IN "
-                + "('ciudades', 'aerolineas', 'vuelos', 'pasajeros', 'reservas')";
-        try (Statement sentencia = conexion.createStatement();
-             ResultSet resultado = sentencia.executeQuery(sql)) {
-            resultado.next();
-            return resultado.getInt(1);
-        }
-    }
-
-    private void crearBaseDatos(boolean nueva) throws IOException, SQLException {
-        // Solo una línea con -- separa sentencias. Las funciones contienen varios ; internos.
+    private void crearBaseDatos() throws IOException, SQLException {
+        // Leo el fichero entero y lo separo por las lineas que solo tienen --
         String[] consultas = leerFichero().split("(?m)^--\\s*$");
-        try (Statement sentencia = conexion.createStatement()) {
-            for (String consulta : consultas) {
-                String sql = consulta.trim();
-                // En una base parcial solo se recuperan las tablas que faltan.
-                if (!sql.isEmpty() && (nueva || sql.startsWith("USE ") || sql.startsWith("CREATE TABLE"))) {
-                    sentencia.execute(sql);
-                }
+        // Ejecuto una a una las sentencias
+        for (String consulta : consultas) {
+            if (!consulta.trim().isEmpty()) {
+                PreparedStatement sentencia = conexion.prepareStatement(consulta);
+                sentencia.executeUpdate();
+                sentencia.close();
             }
         }
     }

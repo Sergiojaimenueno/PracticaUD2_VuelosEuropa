@@ -138,6 +138,7 @@
                   <component id="3f5" class="javax.swing.JButton" binding="btnCiudadesAnadir">
                     <constraints/>
                     <properties>
+                      <actionCommand value="anadirCiudad"/>
                       <text value="Añadir"/>
                       <enabled value="false"/>
                     </properties>
@@ -145,6 +146,7 @@
                   <component id="3f6" class="javax.swing.JButton" binding="btnCiudadesModificar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="modificarCiudad"/>
                       <text value="Modificar"/>
                       <enabled value="false"/>
                     </properties>
@@ -152,6 +154,7 @@
                   <component id="3f7" class="javax.swing.JButton" binding="btnCiudadesEliminar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="eliminarCiudad"/>
                       <text value="Eliminar"/>
                       <enabled value="false"/>
                     </properties>
@@ -295,6 +298,7 @@
                   <component id="406" class="javax.swing.JButton" binding="btnAerolineasAnadir">
                     <constraints/>
                     <properties>
+                      <actionCommand value="anadirAerolinea"/>
                       <text value="Añadir"/>
                       <enabled value="false"/>
                     </properties>
@@ -302,6 +306,7 @@
                   <component id="407" class="javax.swing.JButton" binding="btnAerolineasModificar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="modificarAerolinea"/>
                       <text value="Modificar"/>
                       <enabled value="false"/>
                     </properties>
@@ -309,6 +314,7 @@
                   <component id="408" class="javax.swing.JButton" binding="btnAerolineasEliminar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="eliminarAerolinea"/>
                       <text value="Eliminar"/>
                       <enabled value="false"/>
                     </properties>
@@ -509,6 +515,7 @@
                   <component id="41d" class="javax.swing.JButton" binding="btnVuelosAnadir">
                     <constraints/>
                     <properties>
+                      <actionCommand value="anadirVuelo"/>
                       <text value="Añadir"/>
                       <enabled value="false"/>
                     </properties>
@@ -516,6 +523,7 @@
                   <component id="41e" class="javax.swing.JButton" binding="btnVuelosModificar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="modificarVuelo"/>
                       <text value="Modificar"/>
                       <enabled value="false"/>
                     </properties>
@@ -523,6 +531,7 @@
                   <component id="41f" class="javax.swing.JButton" binding="btnVuelosEliminar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="eliminarVuelo"/>
                       <text value="Eliminar"/>
                       <enabled value="false"/>
                     </properties>
@@ -685,6 +694,7 @@
                   <component id="430" class="javax.swing.JButton" binding="btnPasajerosAnadir">
                     <constraints/>
                     <properties>
+                      <actionCommand value="anadirPasajero"/>
                       <text value="Añadir"/>
                       <enabled value="false"/>
                     </properties>
@@ -692,6 +702,7 @@
                   <component id="431" class="javax.swing.JButton" binding="btnPasajerosModificar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="modificarPasajero"/>
                       <text value="Modificar"/>
                       <enabled value="false"/>
                     </properties>
@@ -699,6 +710,7 @@
                   <component id="432" class="javax.swing.JButton" binding="btnPasajerosEliminar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="eliminarPasajero"/>
                       <text value="Eliminar"/>
                       <enabled value="false"/>
                     </properties>
@@ -899,6 +911,7 @@
                   <component id="447" class="javax.swing.JButton" binding="btnReservasAnadir">
                     <constraints/>
                     <properties>
+                      <actionCommand value="anadirReserva"/>
                       <text value="Añadir"/>
                       <enabled value="false"/>
                     </properties>
@@ -906,6 +919,7 @@
                   <component id="448" class="javax.swing.JButton" binding="btnReservasModificar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="modificarReserva"/>
                       <text value="Modificar"/>
                       <enabled value="false"/>
                     </properties>
@@ -913,6 +927,7 @@
                   <component id="449" class="javax.swing.JButton" binding="btnReservasEliminar">
                     <constraints/>
                     <properties>
+                      <actionCommand value="eliminarReserva"/>
                       <text value="Eliminar"/>
                       <enabled value="false"/>
                     </properties>

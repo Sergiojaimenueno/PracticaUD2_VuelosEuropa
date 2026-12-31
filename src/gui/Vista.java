@@ -5,6 +5,7 @@ import com.github.lgooddatepicker.components.DatePicker;
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+import java.awt.Dimension;
 
 public class Vista extends JFrame {
     JPanel panel1;
@@ -82,6 +83,17 @@ public class Vista extends JFrame {
     JTable reservasTabla;
     DefaultTableModel dtmReservas;
 
+    // Menú
+    JMenuItem itemOpciones;
+    JMenuItem itemDesconectar;
+    JMenuItem itemSalir;
+    OptionDialog optionDialog;
+
+    // Cuadro de diálogo de la contraseña de administrador
+    JDialog adminPasswordDialog;
+    JButton btnValidate;
+    JPasswordField adminPassword;
+
     public Vista() {
         super("Vuelos Europa");
         initFrame();
@@ -89,7 +101,10 @@ public class Vista extends JFrame {
 
     private void initFrame() {
         setContentPane(panel1);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
+        optionDialog = new OptionDialog(this);
+        setMenu();
+        setAdminDialog();
         setEnumComboBox();
         setTableModels();
         pack();
@@ -150,5 +165,38 @@ public class Vista extends JFrame {
         }, 0);
         reservasTabla.setModel(dtmReservas);
         reservasTabla.setDefaultEditor(Object.class, null);
+    }
+
+    private void setMenu() {
+        JMenuBar barra = new JMenuBar();
+        JMenu menu = new JMenu("Archivo");
+        itemOpciones = new JMenuItem("Opciones");
+        itemOpciones.setActionCommand("Opciones");
+        itemDesconectar = new JMenuItem("Desconectar");
+        itemDesconectar.setActionCommand("Desconectar");
+        itemSalir = new JMenuItem("Salir");
+        itemSalir.setActionCommand("Salir");
+        menu.add(itemOpciones);
+        menu.add(itemDesconectar);
+        menu.add(itemSalir);
+        barra.add(menu);
+        this.setJMenuBar(barra);
+    }
+
+    private void setAdminDialog() {
+        btnValidate = new JButton("Validar");
+        btnValidate.setActionCommand("abrirOpciones");
+        adminPassword = new JPasswordField();
+        adminPassword.setPreferredSize(new Dimension(100, 26));
+        // El JOptionPane muestra el campo de contraseña y el botón Validar
+        Object[] options = new Object[]{adminPassword, btnValidate};
+        JOptionPane jop = new JOptionPane("Introduce la contraseña",
+                JOptionPane.WARNING_MESSAGE, JOptionPane.YES_NO_OPTION, null, options);
+        // JDialog modal que contiene ese JOptionPane
+        adminPasswordDialog = new JDialog(this, "Opciones", true);
+        adminPasswordDialog.setDefaultCloseOperation(JDialog.DISPOSE_ON_CLOSE);
+        adminPasswordDialog.setContentPane(jop);
+        adminPasswordDialog.pack();
+        adminPasswordDialog.setLocationRelativeTo(this);
     }
 }
